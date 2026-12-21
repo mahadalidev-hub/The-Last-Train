@@ -40,7 +40,7 @@ constexpr int ROOMS_PER_FLOOR = 4;
 constexpr int MAX_ENERGY = 100;
 constexpr int MAX_TIME = 100;
 constexpr int INITIAL_ENERGY = 100;
-constexpr int INITIAL_TIME = 50;
+constexpr int INITIAL_TIME = 75;
 constexpr int MAX_INVENTORY = 20;
 constexpr int MAX_SCORE = 520;
 
